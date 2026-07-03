@@ -38,6 +38,11 @@
   .brand .t{color:var(--teal)}
   .badge{font-size:12.5px;letter-spacing:1.5px;text-transform:uppercase;color:var(--teal);
     border:1px solid var(--line);border-radius:999px;padding:7px 14px;background:rgba(51,198,179,.06)}
+  .navr{display:flex;align-items:center;gap:12px}
+  .login{display:inline-flex;align-items:center;gap:7px;text-decoration:none;color:var(--teal);
+    border:1px solid var(--teal);border-radius:999px;padding:8px 16px;font-weight:700;font-size:14px;
+    background:rgba(51,198,179,.06);transition:.15s}
+  .login:hover{background:var(--teal);color:#06221d}
 
   /* hero */
   .hero{text-align:center;padding:64px 0 28px}
@@ -100,7 +105,10 @@
   <header>
     <div class="nav">
       <div class="brand"><svg class="star"><use href="#s"/></svg>PolarStar <span class="t">Lab</span></div>
-      <div class="badge">Launching soon</div>
+      <div class="navr">
+        <div class="badge">Launching soon</div>
+        <a class="login" href="https://app.polarstarlab.com">Log in</a>
+      </div>
     </div>
   </header>
 
